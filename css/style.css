@@ -1,0 +1,414 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+ 
+body {
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f6f8;
+    padding-top: 80px;
+
+}
+ 
+a {
+    color: #333;
+    text-decoration: none;
+}
+ 
+ul {
+    list-style: none;
+}
+ 
+h1,h2,h3 {
+   font-family: 'Poppins', sans-serif; 
+}
+
+
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background: #ffffff;
+}
+  
+.intro {
+   
+    display: flex;
+    justify-content: space-between;
+    padding: 15px  8%;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px; 
+}
+
+.nav-links li {
+    position: relative;
+}
+ 
+.nav-links a:hover {
+    color: brown;
+}
+ 
+.nav-links li ul {
+  position: absolute;
+  top: 30px;
+  left: 0;
+  background: #fff;
+  padding: 10px;
+  display: none;
+  border: 1px solid #ddd;
+}
+ 
+.nav-links li:hover ul {
+    display: block;
+}
+
+.mobile {
+  display: none;
+}
+ 
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+ 
+.logo span:nth-child(1) {
+    width: 2rem;
+    height: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: brown;
+    color: white;
+    border-radius: 5px;
+}
+ 
+.logo span:nth-child(2) {
+    font-weight: 600;
+}
+ 
+.hero {
+    text-align: center;
+    background-color: rgb(227, 215, 215);
+}
+
+.hero img {
+    width: 150px;
+    border-radius: 50%;
+}
+ 
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 18px;
+    background: #8B4513;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+ 
+.btn:hover {
+    background: rgb(15, 12, 12);
+    transform: translateX(10px);
+}
+ 
+section { 
+  padding: 80px 8%;
+  max-width: 1204px;
+  margin: 0 auto;
+ }
+ 
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+}
+
+ 
+.about-grid img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 15px;
+    object-fit: cover;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.about-grid img:hover {
+    transform: scale(1.05);
+}
+
+ 
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+ 
+.skill-card i {
+    color: gold;
+    margin-right: 5px;
+}
+ 
+.skill-card {
+    background: brown;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.skill-card:hover {
+    background: peru;
+    transform: translateX(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.project {
+  margin-top: 20px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: brown;
+  color: white;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.projects-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+
+}
+
+.project:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.project a {
+    padding: 8px 14px;
+    background: antiquewhite;
+    color: brown;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.project a:hover {
+    background: peru;
+    color: white;
+}
+.project h3 {
+    transition: color 0.3s ease-in-out;
+}
+
+.project:hover h3 {
+    color: gold;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact-content {
+    background: brown;
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    margin: 20px auto;
+    max-width: 600px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 30px;
+    align-items: start;
+}
+
+.contact-grid form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact-grid label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.contact-grid input,
+.contact-grid textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 40px;
+    align-items: stretch; 
+}
+.contact-info {
+    text-align: right;
+}
+
+.contact-info h3 {
+    margin-top: 20px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 40px;
+}
+
+.contact-grid form,
+.contact-info {
+    width: 100%;
+}
+
+.contact-grid form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.contact-info {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    display: grid;
+    align-items: center;
+    place-items: center;
+    
+}
+
+.contact-button {
+    background-color:gray;
+    border: 1px solid rgba(0, 0, 0, 0.3);
+    padding: 0.9rem 3rem;
+    border-radius: 15px;
+    font-weight: 600;
+    transition: filter 0.3s ease-in-out;
+    margin: 0.9rem 0;
+    align-self: flex-start;
+    cursor: pointer;
+}
+
+
+.social-links {
+  margin-top: 15px;
+  gap: 15px;
+
+}
+
+.social-links a {
+  margin-right: 10px;
+  font-size: 1.3rem;
+  background-color: brown;
+  border-radius: 50%;
+  color: white;
+  width: 40px;
+  padding: 10px;
+}
+
+.social-links a:hover {
+    background: peru;
+}
+
+footer {
+    background-color: grey;
+    color: #f6f6f6;
+    padding: 4rem 0;
+    text-align: center;
+}
+
+
+@media (max-width: 768px) {
+
+  .nav-links {
+    display: none;
+  }
+
+  .about-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .about-grid img {
+        margin: 0 auto;
+    }
+
+  .mobile {
+    display: flex;
+    align-items: center;
+  }
+
+  .mobile button {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+  }
+
+  .mobile-dropdown {
+    display: none;
+    position: absolute;
+    right: 8%;
+    top: 60px;
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 10px;
+  }
+
+  .mobile:focus-within .mobile-dropdown {
+    display: block;
+  }
+
+  .skills-grid {
+    justify-content: center;
+  }
+
+  .hero h1 {
+    font-size: 1.5rem;
+  }
+   .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+
+  section {
+    padding: 60px 5%;
+  }
+
+  .hero img {
+    width: 120px;
+  }
+
+  .about img {
+    width: 150px;
+  }
+}
